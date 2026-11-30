@@ -20,3 +20,9 @@ resource "azurerm_resource_group" "rg1" {
   name     = "saurabh-rg"
   location = "East US"
 }
+
+
+resource "azurerm_resource_group" "rg2" {
+  name     = "saurabh-rg33"
+  location = "East US"
+}
