@@ -40,6 +40,12 @@ resource "azurerm_resource_group" "rg6" {
   location = "central india"
 }
 
+
+resource "azurerm_resource_group" "rg88" {
+  name     = "saurabh-rg88"
+  location = "central india"
+}
+
 resource "azurerm_resource_group" "rg7" {
   name     = "saurabh-rg9"
   location = "central india"
