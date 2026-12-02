@@ -35,3 +35,7 @@ resource "azurerm_resource_group" "rg64764" {
   name     = "saurabh-rg78686"
   location = "East US"
 }
+resource "azurerm_resource_group" "rg6" {
+  name     = "saurabh-rg6"
+  location = "central india"
+}
