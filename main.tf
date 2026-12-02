@@ -31,7 +31,4 @@ resource "azurerm_resource_group" "rg4" {
   location = "East US"
 }
 
-resource "azurerm_resource_group" "rg5" {
-  name     = "saurabh-rg5"
-  location = "East US"
-}
+
